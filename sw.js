@@ -1,5 +1,5 @@
 'use strict';
-const name='moriken-photobook-v0.1.2';
+const name='moriken-photobook-v0.1.3';
 const paths=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(name).then(cache=>cache.addAll(paths)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
